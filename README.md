@@ -50,6 +50,9 @@ Multi-hook packs covering multiple lifecycle events:
 
 ## Tools & references
 
+- **[ax hooks](https://github.com/Necmttn/ax#author-your-own-guards)** —
+  Author typed Claude Code hooks, backtest them against local tool-call history,
+  and install starter guards.
 - **[Hook Generator](https://landing-ianymu.vercel.app/hook-generator/)** — Customize a verify-before-stop hook for your stack (test command, build command, TTL).
 - **[Settings.json Checker](https://landing-ianymu.vercel.app/settings-checker/)** — Audit your `.claude/settings.json` for missing guards.
 - **[Claude Code Hooks Cheat Sheet (Gist)](https://gist.github.com/ianymu/1eb7238b2bac24dc9fdb3784a13c0a26)** — Full Stop/PreToolUse/PostToolUse contract + the 8-block cap gotcha.
