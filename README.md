@@ -40,7 +40,7 @@ _Submit yours via PR._
 
 Fire on Claude Code UI events.
 
-_Submit yours via PR._
+- **[ClaudeVoice](https://github.com/sunlinhua-dotcom/claudevoice)** — Speaks the alert and pushes it to your phone when Claude Code fires a Notification (needs input or permission), so a blocked session isn't missed. Fires on Notification, Stop, and SubagentStop. No external dependencies; free Edge TTS, no API key. MIT.
 
 ## Hook collections
 
