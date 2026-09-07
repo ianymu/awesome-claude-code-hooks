@@ -28,7 +28,7 @@ Fire when Claude tries to end a turn. Use exit 2 to block + stderr to instruct t
 
 Fire before every tool call. Block secrets, enforce plan-first, scan diffs.
 
-_Submit yours via PR._
+- **[claude-seatbelt](https://github.com/ScrapeUnblocker/claude-seatbelt)** — Prompts before a Bash/PowerShell command irreversibly wipes a database (`DROP`/`TRUNCATE`/`DELETE`-without-`WHERE`, Mongo drop, Redis `FLUSHALL`, migration teardown), so `--dangerously-skip-permissions` mode can't nuke your data. Fails open; filesystem/infra guards opt-in via `.seatbelt.json`. No external calls. Zero deps (Node stdlib); repo also ships a git pre-commit secret scanner. MIT, ~2 files. _(PreToolUse)_
 
 ## PostToolUse hooks
 
